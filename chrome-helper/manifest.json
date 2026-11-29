@@ -8,6 +8,6 @@
   "content_scripts": [{
     "matches": ["https://timofeyalekperov.github.io/dental-clinic-desk/"],
     "js": ["content.js"],
-    "run_at": "document_start"
+    "run_at": "document_idle"
   }]
 }
