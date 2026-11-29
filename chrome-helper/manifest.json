@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Клиники — три вкладки демо",
+  "version": "1.0.0",
+  "description": "Открывает главную, запись и CRM в новом окне Chrome по кнопке рабочего сайта.",
+  "permissions": [],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://timofeyalekperov.github.io/dental-clinic-desk/"],
+    "js": ["content.js"],
+    "run_at": "document_start"
+  }]
+}
